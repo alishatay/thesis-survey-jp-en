@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>問卷轉發中...</title>
+    <script>
+        // 這裡是您要設定的 4 個問卷連結
+        // 請小心保留前後的引號 ' ' 和結尾的逗號 ,
+        var urls = [
+            'https://forms.gle/YoY3xDGAt6rpNiJw8',
+            'https://forms.gle/1pX4JKtpWKgk3sk98',
+            'https://forms.gle/aCqZRTHBx476SKtv5',
+            'https://forms.gle/E6UiUmRzhAEfWtik6'
+        ];
+
+        // 隨機選取一個連結 (從 0 到 3 之間隨機)
+        var randomIndex = Math.floor(Math.random() * urls.length);
+
+        // 執行轉發
+        window.location.href = urls[randomIndex];
+    </script>
+</head>
+<body>
+    <div class="message">
+        <p style="font-size: 1.2em; font-weight: bold;">
+            Loading survey, please wait...
+        </p>
+        <p style="font-size: 1em; color: #555;">
+            アンケートを読み込んでいます。<br>
+            少々お待ちください...
+        </p>
+    </div>
+</body>
+</html>
